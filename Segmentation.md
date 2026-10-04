@@ -6,5 +6,17 @@ To start with automated segmentation, you will first need a training set to trai
 ### Audacity
 [Audacity](https://www.audacityteam.org/) is a free audio editing software. It is very useful for annotation through using 'labels'. Simply select the portion of the audio that contains the vocalization and press Ctrl+B. This adds a label for the position of the audio. You can further add text to annotate particular call types. Export the labels to a .txt file for further analysis.
 
-### Avisoft-SASLab Pro
-[Avisoft-SASLab Pro](https://avisoft.com/sound-analysis/) is a paid software created by Avisoft. It is a very powerful tools developed for bioacoustics applications, and provides options to not just annotate, but also measure and analyse sound recordings. 
+### Avisoft-SASLab
+[Avisoft-SASLab](https://avisoft.com/sound-analysis/) is a software created by Avisoft. The paid Pro version is a very powerful tools developed for bioacoustics applications, and provides options to not just annotate, but also measure and analyse sound recordings. A free version is available with lesser capabilities for simpler tasks.
+
+### Raven
+[Raven](https://www.ravensoundsoftware.com/software/) is a software created by the Cornell Lab of Ornithology. Again, both a free and paid version is available, with the paid version providing options to annotate, analyse and measure sound recordings. The free version is sufficient for simple tasks, including annotation. 
+
+## Automated segmentation tools
+Numerous tools are available for automated segmentation. Each tool has pros and cons, and new tools are continuously developed. When selecting a tool, think about what best fits your data, what computing facilities you have access to, and what programming language you're most comfortable with. Find a short overview of some common tools below.
+
+### DeepSqueak
+[DeepSqueak](https://www.nature.com/articles/s41386-018-0303-6) is a MATLAB-based tool with a GUI. It was originally built to detect USVs and comes with pre-trained models for mouse and rat USVs. It is relatively easy to set up and use (provided you have MATLAB). This tool uses image recognition to detect vocalizations within the 2D space of the spectrogram. As such it lets you annotate data in 2D (i.e. not just a timepoint, but also the frequencies). It also provides a number of useful analyses built into the GUI, making it a one-stop-shop. The tool can be downloaded from the [GitHub page](https://github.com/DrCoffey/DeepSqueak)
+
+### ANIMAL-SPOT
+[]()
