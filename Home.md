@@ -7,3 +7,5 @@ This workshop focuses on four topics:
 - Feature extraction
 - Classification
 - Postprocessing
+
+If you want to follow along with the workshop, please prepare by following the [setup instructions](Setup) prior to the workshop 
