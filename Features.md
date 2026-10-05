@@ -4,4 +4,13 @@ After segmentation the next step is feature extraction. In short, this means tha
 Classical ways of analysing acoustic signals is through analysis of the spectrogram. Here numerous spectral, temporal, and other features may be measured. In some cases, researchers may design custom measures that they believe set different acoustic signals apart, such as the [number of jumps in mouse vocalizations](https://doi.org/10.1242/jeb.239814). For a comprehensive overview see our review (Grijseels et al., 2026).
 
 Features can be extracted using various tools, the most commonly used are:
-- Avisoft-SASLab (
+- [Avisoft-SASLab Pro](https://avisoft.com/sound-analysis/)
+- [Raven Pro](https://www.ravensoundsoftware.com/software/raven-pro/)
+- [PRAAT](https://www.fon.hum.uva.nl/praat/)
+
+Within Python, there are several packages that can help you with audio analysis:
+- [librosa](https://librosa.org/doc/latest/index.html)
+- [parselmouth](https://parselmouth.readthedocs.io/en/stable/)
+
+## Latent features
+Latent features uses machine learning to extract features from data in an unbiased way. For an excellent overview of techniques and practical information, see [Sainburg et al. (2020)](https://doi.org/10.1371/journal.pcbi.1008228), and the practical guide based on it, [Thomas et al. (2022)](https://doi.org/10.1111/1365-2656.13754).
