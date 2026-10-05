@@ -3,6 +3,7 @@ To follow along with the workshop, you will need to have Python installed along 
 Before starting, download or [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the GitHub repository.
 
 ### Setting up the environment
+- Before starting, download or [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the GitHub repository.
 - Install miniforge following the instructions [here](https://github.com/conda-forge/miniforge). 
 - Create a new environment using `conda create -n ABL_workshop` (you can replace ABL_workshop with any name you prefer)
 - Activate the new environment using `conda activate ABL_workshop`
