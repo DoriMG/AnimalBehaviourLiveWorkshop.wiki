@@ -14,3 +14,5 @@ Within Python, there are several packages that can help you with audio analysis:
 
 ## Latent features
 Latent features uses machine learning to extract features from data in an unbiased way. For an excellent overview of techniques and practical information, see [Sainburg et al. (2020)](https://doi.org/10.1371/journal.pcbi.1008228), and the practical guide based on it, [Thomas et al. (2022)](https://doi.org/10.1111/1365-2656.13754).
+
+In the workshop, we will focus on autoencoders and UMAP to be able to give a practical demonstration of these. However, there are many more ways of performing dimensionality reduction and latent features extraction. Again, for a comprehensive overview, see [Sainburg et al. (2020)](https://doi.org/10.1371/journal.pcbi.1008228). 
