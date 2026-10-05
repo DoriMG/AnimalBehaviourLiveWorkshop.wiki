@@ -11,4 +11,4 @@ Before starting, download or [clone](https://docs.github.com/en/repositories/cre
 
 ### Getting started with the code
 - The workshop follow-along document is written as a [Jupyter Notebook](https://jupyter.org/). Open Jupyter by running `jupyter notebook`. This will open in your default browser.
-- In the browser, navigate to notebook file.
+- In the browser, navigate to the notebook file. The work is divided into 4 notebooks, corresponding to the topics on this wiki: [Segmentation](Segmentation), [Feature Extraction](Feature Extraction), [Classification](Classification), [Postprocessing](Postprocessing)
