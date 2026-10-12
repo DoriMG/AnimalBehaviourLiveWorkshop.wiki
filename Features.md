@@ -12,6 +12,13 @@ Within Python, there are several packages that can help you with audio analysis:
 - [librosa](https://librosa.org/doc/latest/index.html)
 - [parselmouth](https://parselmouth.readthedocs.io/en/stable/)
 
+### Librosa
+[Librosa](https://librosa.org/doc/latest/index.html) is a python package well suited for audio analysis. An overview of all feature extraction functions, see the documentation [here](https://librosa.org/doc//1.0.0/api/feature.html). In addition, librosa has functions to [calculate](https://librosa.org/doc//1.0.0/api/spectral.html) and [display](https://librosa.org/doc//1.0.0/api/display.html) various types of spectrograms. It is therefore a very valuable tool in bioacoustic analysis.
+
+### Parselmouth
+[Parselmouth](https://parselmouth.readthedocs.io/en/stable/) is the Python port for [PRAAT](https://www.fon.hum.uva.nl/praat/). It allows for many of the same features as librosa, and is especially suited for those already used to working with Praat. As a scientific software developed by bioacousticians, it has all the functions you could possibly need to extract features and analyse your recordings.
+
+
 ## Latent features
 Latent features uses machine learning to extract features from data in an unbiased way. For an excellent overview of techniques and practical information, see [Sainburg et al. (2020)](https://doi.org/10.1371/journal.pcbi.1008228), and the practical guide based on it, [Thomas et al. (2022)](https://doi.org/10.1111/1365-2656.13754).
 
