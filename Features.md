@@ -8,7 +8,7 @@ Features can be extracted using various tools, the most commonly used are:
 - [Raven Pro](https://www.ravensoundsoftware.com/software/raven-pro/)
 - [PRAAT](https://www.fon.hum.uva.nl/praat/)
 
-Within Python, there are several packages that can help you with audio analysis:
+Within Python, there are several packages that can help you with audio analysis. You can see examples of their usage in the `2_feature_extraction` notebook.
 - [librosa](https://librosa.org/doc/latest/index.html)
 - [parselmouth](https://parselmouth.readthedocs.io/en/stable/)
 
