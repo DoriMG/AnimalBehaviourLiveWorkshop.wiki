@@ -5,6 +5,6 @@ Here you can find an interactive version of the information presented during the
 This workshop focuses on three topics:
 - [Segmentation](Segmentation)
 - [Feature extraction](Features)
-- [Classification](Classification)
+- [Postprocessing](Postprocessing)
 
 If you want to follow along with the workshop, please prepare by following the [setup instructions](Setup) prior to the workshop 
